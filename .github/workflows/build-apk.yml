@@ -113,7 +113,7 @@ jobs:
                   minSdk = 24
                   targetSdk = 35
                   versionCode = 1
-                  versionName = "6.6.6"
+                  versionName = "1.0.0"
               }
 
               buildTypes {
@@ -218,7 +218,7 @@ jobs:
                       android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize|screenLayout|uiMode"
                       android:exported="true"
                       android:launchMode="singleTask"
-                      android:screenOrientation="sensorLandscape">
+                      android:screenOrientation="portrait">
                       <intent-filter>
                           <action android:name="android.intent.action.MAIN" />
                           <category android:name="android.intent.category.LAUNCHER" />
